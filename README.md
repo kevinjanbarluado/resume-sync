@@ -30,7 +30,7 @@ It ignores differences that only look like mismatches, such as "Sr." and "Senior
 
 ## Install
 
-You need [Claude Code](https://code.claude.com) and Python 3.9 or newer. For LinkedIn and the job sites, you also need the [Claude in Chrome](https://claude.com/chrome) extension.
+You need [Claude Code](https://code.claude.com) and Python 3.10 or newer. For LinkedIn and the job sites, you also need the [Claude in Chrome](https://claude.com/chrome) extension.
 
 In Claude Code, run:
 
