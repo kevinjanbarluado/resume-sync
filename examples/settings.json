@@ -1,0 +1,41 @@
+{
+  "manyMismatches": 5,
+  "sources": [
+    {
+      "id": "github",
+      "label": "GitHub profile",
+      "enabled": true,
+      "via": "web",
+      "url": "https://github.com/sam-example"
+    },
+    {
+      "id": "website",
+      "label": "Personal website",
+      "enabled": true,
+      "via": "web",
+      "url": "https://example.com"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "enabled": true,
+      "via": "browser",
+      "url": "https://www.linkedin.com/in/sam-example/"
+    },
+    {
+      "id": "indeed",
+      "label": "Indeed",
+      "enabled": false,
+      "via": "browser",
+      "url": "https://profile.indeed.com/"
+    },
+    {
+      "id": "onlinejobs",
+      "label": "OnlineJobs.ph",
+      "enabled": false,
+      "via": "browser",
+      "url": "https://www.onlinejobs.ph/"
+    }
+  ],
+  "accepted": []
+}

@@ -1,0 +1,10 @@
+{
+  "label": "GitHub profile",
+  "status": "read",
+  "name": "Sam Rivera",
+  "headline": "Full-Stack Developer",
+  "location": "Cebu City, PH",
+  "brokenLinks": [
+    "https://old.example.com"
+  ]
+}

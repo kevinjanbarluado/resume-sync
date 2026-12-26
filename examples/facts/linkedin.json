@@ -1,0 +1,29 @@
+{
+  "label": "LinkedIn",
+  "status": "read",
+  "name": "Sam Rivera",
+  "headline": "Sr. Full Stack Engineer | Open to work",
+  "location": "Cebu City, Philippines",
+  "email": "sam@example.com",
+  "yearsExperience": "11+",
+  "jobs": [
+    {
+      "company": "Northwind Traders",
+      "title": "Senior Software Engineer",
+      "start": "2022-06",
+      "end": "2024-02"
+    },
+    {
+      "company": "Fabrikam",
+      "title": "Software Engineer",
+      "start": "2019-04",
+      "end": "2022-05"
+    },
+    {
+      "company": "Puzzle League",
+      "title": "Programmer",
+      "start": "2015-10",
+      "end": "2019-02"
+    }
+  ]
+}

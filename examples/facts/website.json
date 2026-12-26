@@ -1,0 +1,42 @@
+{
+  "label": "Personal website",
+  "status": "read",
+  "name": "Sam Rivera",
+  "headline": "Senior Full-Stack Engineer",
+  "location": "Cebu City, Philippines",
+  "email": "sam@example.com",
+  "yearsExperience": "11+",
+  "pageYear": 2024,
+  "jobs": [
+    {
+      "company": "Northwind Traders",
+      "title": "Cloud Engineer",
+      "start": "2024-03",
+      "end": "present"
+    },
+    {
+      "company": "Northwind Traders",
+      "title": "Senior Software Engineer",
+      "start": "2022-06",
+      "end": "2024-02"
+    },
+    {
+      "company": "Fabrikam",
+      "title": "Software Engineer",
+      "start": "2019-04",
+      "end": "2022-05"
+    },
+    {
+      "company": "Puzzle League",
+      "title": "Programmer",
+      "start": "2015-10",
+      "end": "2019-02"
+    }
+  ],
+  "skills": [
+    "React",
+    "Node",
+    "Amazon Web Services",
+    "Docker"
+  ]
+}
