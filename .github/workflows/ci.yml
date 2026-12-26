@@ -18,3 +18,4 @@ jobs:
           python-version: ${{ matrix.python }}
       - run: python -m unittest discover -s tests
       - run: python skills/resume-sync/scripts/compare.py examples/facts --settings examples/settings.json
+      - run: python skills/resume-sync/scripts/history.py --folder examples show

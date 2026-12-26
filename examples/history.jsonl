@@ -1,0 +1,2 @@
+{"date": "2025-12-02", "source": "linkedin", "label": "LinkedIn", "by": "claude", "what": "Skills", "added": ["TypeScript", "Terraform"], "removed": ["Microsoft Office"], "note": "Removing a skill also removes its endorsements"}
+{"date": "2026-01-08", "source": "website", "label": "Personal website", "by": "outside", "what": "Headline", "old": "Full-Stack Developer", "new": "Senior Full-Stack Engineer"}
