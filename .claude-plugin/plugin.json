@@ -1,0 +1,10 @@
+{
+  "name": "resume-sync",
+  "version": "1.0.0",
+  "description": "Keeps your resume and online profiles in sync. Finds what doesn't match, suggests fixes, and asks before changing anything.",
+  "author": { "name": "kevinjanbarluado" },
+  "homepage": "https://github.com/kevinjanbarluado/resume-sync",
+  "repository": "https://github.com/kevinjanbarluado/resume-sync",
+  "license": "MIT",
+  "keywords": ["resume", "cv", "linkedin", "github-profile", "portfolio", "job-search"]
+}

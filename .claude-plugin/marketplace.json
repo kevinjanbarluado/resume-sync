@@ -1,0 +1,12 @@
+{
+  "name": "resume-sync",
+  "description": "The resume-sync skill for Claude Code.",
+  "owner": { "name": "kevinjanbarluado" },
+  "plugins": [
+    {
+      "name": "resume-sync",
+      "source": "./",
+      "description": "Keeps your resume and online profiles in sync. Finds what doesn't match, suggests fixes, and asks before changing anything."
+    }
+  ]
+}
