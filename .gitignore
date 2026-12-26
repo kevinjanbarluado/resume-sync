@@ -5,3 +5,6 @@ __pycache__/
 *.docx
 settings.json
 !examples/settings.json
+history.jsonl
+!examples/history.jsonl
+last-read/

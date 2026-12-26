@@ -28,6 +28,23 @@ You switch each profile on or off at the start of a check. If you don't have a p
 
 It ignores differences that only look like mismatches, such as "Sr." and "Senior", "React.js" and "React", or two roles at one company listed as one.
 
+## What it remembers
+
+Every check adds to a history of what changed on each profile, when, and whether Claude did it or it happened somewhere else:
+
+```
+2025-12-02 · LinkedIn · Skills · changed by Claude, approved by you
+  Added:    TypeScript, Terraform
+  Removed:  Microsoft Office
+  Note:     Removing a skill also removes its endorsements
+
+2026-01-08 · Personal website · Headline · changed outside resume-sync
+  Old:      Full-Stack Developer
+  New:      Senior Full-Stack Engineer
+```
+
+Each report starts with what changed since the last one, and you can ask about it at any time.
+
 ## Install
 
 You need [Claude Code](https://code.claude.com) and Python 3.10 or newer. For LinkedIn and the job sites, you also need the [Claude in Chrome](https://claude.com/chrome) extension.
@@ -49,23 +66,26 @@ Ask in your own words:
 
 > Is my LinkedIn out of date?
 
+> What changed on my LinkedIn this month?
+
 The first time, it asks where your resume is and collects your profile links. After that, it also tells you what's new and what's been fixed since the last check.
 
 ## Your privacy
 
-- Your resume details, settings and reports are saved only on your computer, in `~/.config/resume-sync/`. As with anything you ask Claude to read, Claude processes the text to do the work.
+- Your resume details, settings, reports and history are saved only on your computer, in `~/.config/resume-sync/`. As with anything you ask Claude to read, Claude processes the text to do the work.
 - It never signs in for you, types passwords or solves CAPTCHAs. If a site asks for one, it skips that site and tells you.
 - It only opens your own profiles.
 - Before every fix, it shows you the old and new text. Changes to your own sites come as a pull request.
 
 ## Try it without Claude
 
-The comparison is a plain Python script with nothing to install:
+The comparison and the history are plain Python scripts with nothing to install:
 
 ```bash
 git clone https://github.com/kevinjanbarluado/resume-sync
 cd resume-sync
 python3 skills/resume-sync/scripts/compare.py examples/facts --settings examples/settings.json
+python3 skills/resume-sync/scripts/history.py --folder examples show
 ```
 
 ## Good to know
@@ -85,6 +105,7 @@ python3 docs/make-demo.py               # redraw the demo (needs Pillow)
 | `skills/resume-sync/SKILL.md` | The steps Claude follows |
 | `skills/resume-sync/references/` | How to read each site, and the data format |
 | `skills/resume-sync/scripts/compare.py` | The comparison |
+| `skills/resume-sync/scripts/history.py` | The history of changes |
 | `examples/` | Sample data for a made-up person |
 
 ## License
