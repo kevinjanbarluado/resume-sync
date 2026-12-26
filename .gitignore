@@ -1,0 +1,7 @@
+__pycache__/
+
+# Resumes and personal data don't belong in this repository.
+*.pdf
+*.docx
+settings.json
+!examples/settings.json

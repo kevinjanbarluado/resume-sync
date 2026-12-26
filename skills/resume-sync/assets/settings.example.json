@@ -1,0 +1,20 @@
+{
+  "resume": {
+    "file": "~/Documents/resume.pdf",
+    "source": "~/Documents/resume.docx"
+  },
+  "manyMismatches": 5,
+  "careerStart": "",
+  "sources": [
+    { "id": "github", "label": "GitHub profile", "enabled": true, "via": "web", "url": "https://github.com/USERNAME", "fixIn": "github:USERNAME/USERNAME" },
+    { "id": "github-pages", "label": "GitHub landing page", "enabled": true, "via": "web", "url": "https://USERNAME.github.io", "fixIn": "github:USERNAME/USERNAME.github.io" },
+    { "id": "website", "label": "Personal website", "enabled": true, "via": "web", "url": "https://example.com", "fixIn": "" },
+    { "id": "linkedin", "label": "LinkedIn", "enabled": true, "via": "browser", "url": "https://www.linkedin.com/in/USERNAME/" },
+    { "id": "indeed", "label": "Indeed", "enabled": true, "via": "browser", "url": "https://profile.indeed.com/" },
+    { "id": "onlinejobs", "label": "OnlineJobs.ph", "enabled": true, "via": "browser", "url": "https://www.onlinejobs.ph/" },
+    { "id": "other", "label": "Any other profile", "enabled": false, "via": "browser", "url": "" }
+  ],
+  "accepted": [
+    { "match": "github:phone", "profile": "+63 900 000 0000", "reason": "Example: this version uses a local number" }
+  ]
+}
